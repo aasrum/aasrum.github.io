@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-T">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fagrommet</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+        header {
+            text-align: center;
+            border-bottom: 2px solid #005a9e;
+            padding-bottom: 20px;
+            margin-bottom: 40px;
+        }
+        header h1 {
+            color: #005a9e;
+            margin: 0;
+            font-size: 2.5em;
+        }
+        header p {
+            font-size: 1.2em;
+            color: #555;
+        }
+        .subject-section {
+            background-color: #fff;
+            border-radius: 8px;
+            padding: 25px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+        .subject-section h2 {
+            margin-top: 0;
+            color: #333;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 10px;
+        }
+        .resource-list {
+            list-style: none;
+            padding-left: 0;
+        }
+        .resource-list li {
+            font-size: 1.1em;
+            margin-bottom: 10px;
+        }
+        .resource-list li a {
+            text-decoration: none;
+            color: #007bff;
+            font-weight: 500;
+            padding: 5px;
+            border-radius: 4px;
+            transition: background-color 0.2s;
+        }
+        .resource-list li a:hover {
+            background-color: #e6f7ff;
+            text-decoration: underline;
+        }
+        .resource-list li a::after {
+            content: ' →'; /* Legger til en pil for å vise at det er en lenke */
+        }
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Fagrommet</h1>
+            <p>En samling digitale læringsressurser</p>
+        </header>
+
+        <main>
+            <section class="subject-section">
+                <h2>Tysk 🇩🇪</h2>
+                <ul class="resource-list">
+                    <li>
+                        <a href="https://aasrum.github.io/tysk/uhr.html" target="_blank" rel="noopener noreferrer">
+                            Lær klokka (Interaktiv app)
+                        </a>
+                    </li>
+                    </ul>
+            </section>
+
+            <section class="subject-section">
+                <h2>Matematikk 📐</h2>
+                <ul class="resource-list">
+                    <li><i>(Kommer snart)</i></li>
+                </ul>
+            </section>
+            
+            </main>
+
+        <footer>
+            <p>Laget med 🧑‍🏫 av Magnus</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
